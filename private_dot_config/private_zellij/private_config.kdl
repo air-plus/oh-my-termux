@@ -497,3 +497,4 @@ web_client {
 theme_dark "catppuccin-mocha"
 theme_light "catppuccin-latte"
 keybinds preset="unlock-first"
+show_startup_tips false
