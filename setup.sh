@@ -34,6 +34,8 @@ readonly MODULES=(
   'bat'
   'build-essential'
   'delta'
+  'dua'
+  'duf'
   'eza'
   'fastfetch'
   'fd'
@@ -162,6 +164,14 @@ module_delta() {
   module_git
   apt-get install -y git-delta >/dev/null
   chezmoi apply "$HOME/.config/delta"
+}
+
+module_dua() {
+  apt-get install -y dua >/dev/null
+}
+
+module_duf() {
+  apt-get install -y duf >/dev/null
 }
 
 module_eza() {
