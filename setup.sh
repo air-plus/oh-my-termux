@@ -286,6 +286,9 @@ run_module() {
 
 info 'Oh My Termux 开始安装'
 
+info '安装 Chezmoi...'
+apt-get install -y chezmoi >/dev/null
+
 for _m in "${SELECTED_MODULES[@]}"; do
   run_module "$_m"
 done
