@@ -74,7 +74,3 @@ chmod +x setup.sh
 > 不可以，这会覆盖一部分已有配置
 
 </details>
-
----
-
-<p align="center">Made with ❤️</p>
