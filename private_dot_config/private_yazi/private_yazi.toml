@@ -1,11 +1,65 @@
 [[plugin.prepend_previewers]]
-url = "*/"
-run = "mux tree_level_1 tree_level_2 tree_level_3 tree_level_4"
-
-[[plugin.prepend_previewers]]
-url = "*.tar*"
-run = 'piper --format=url -- tar tf "$1"'
-
-[[plugin.prepend_previewers]]
 url = "*.csv"
-run = 'piper -- bat -p --color=always --theme="$([ "$t" = "light" ] && echo Catppuccin Frappe || echo Catppuccin Mocha)" "$1"'
+run = "duckdb"
+
+[[plugin.prepend_previewers]]
+url = "*.tsv"
+run = "duckdb"
+
+[[plugin.prepend_previewers]]
+url = "*.json"
+run = "duckdb"
+
+[[plugin.prepend_previewers]]
+url = "*.parquet"
+run = "duckdb"
+
+[[plugin.prepend_previewers]]
+url = "*.txt"
+run = "duckdb"
+
+[[plugin.prepend_previewers]]
+url = "*.xlsx"
+run = "duckdb"
+
+[[plugin.prepend_previewers]]
+url = "*.db"
+run = "duckdb"
+
+[[plugin.prepend_previewers]]
+url = "*.duckdb"
+run = "duckdb"
+
+[[plugin.prepend_previewers]]
+mime = "application/{*zip,tar,bzip2,7z*,rar,xz,zstd,java-archive}"
+run  = "ouch"
+
+[[plugin.prepend_preloaders]]
+url   = "*.xlsx"
+run   = "duckdb"
+multi = false
+
+[[plugin.prepend_preloaders]]
+url   = "*.csv"
+run   = "duckdb"
+multi = false
+
+[[plugin.prepend_preloaders]]
+url   = "*.tsv"
+run   = "duckdb"
+multi = false
+
+[[plugin.prepend_preloaders]]
+url   = "*.json"
+run   = "duckdb"
+multi = false
+
+[[plugin.prepend_preloaders]]
+url   = "*.parquet"
+run   = "duckdb"
+multi = false
+
+[[plugin.prepend_preloaders]]
+url   = "*.txt"
+run   = "duckdb"
+multi = false
