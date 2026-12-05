@@ -1,10 +1,10 @@
 return {
-  {
-    'folke/snacks.nvim',
-    opts = {
-      dashboard = {
-        preset = {
-          header = [[
+  -- 自定义启动页
+  'folke/snacks.nvim',
+  opts = {
+    dashboard = {
+      preset = {
+        header = [[
     )           *                                            
      ( /(     )   (  `           *   )                           
       )\()) ( /(   )\))(  (     ` )  /(  (  (      )     (     )  
@@ -16,14 +16,13 @@ return {
                                |__/                                    
 ]],
 
-          -- stylua: ignore
-          ---@type snacks.dashboard.Item[]
-          keys = {
-            { icon = '󰒲 ', key = 'l', desc = 'Lazy', action = ':Lazy' },
-            { icon = ' ', key = 'e', desc = 'Lazy Extras', action = ':LazyExtras' },
-            { icon = '󱌢 ', key = 'm', desc = 'Mason', action = ':Mason' },
-            { icon = ' ', key = 'q', desc = 'Quit', action = ':q' },
-          },
+        -- stylua: ignore
+        ---@type snacks.dashboard.Item[]
+        keys = {
+          { icon = '󰒲 ', key = 'l', desc = 'Lazy', action = ':Lazy' },
+          { icon = ' ', key = 'e', desc = 'Lazy Extras', action = ':LazyExtras' },
+          { icon = '󱌢 ', key = 'm', desc = 'Mason', action = ':Mason' },
+          { icon = ' ', key = 'q', desc = 'Quit', action = ':q' },
         },
       },
     },
