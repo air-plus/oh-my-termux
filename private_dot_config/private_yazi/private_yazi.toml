@@ -15,10 +15,6 @@ url = "*.parquet"
 run = "duckdb"
 
 [[plugin.prepend_previewers]]
-url = "*.txt"
-run = "duckdb"
-
-[[plugin.prepend_previewers]]
 url = "*.xlsx"
 run = "duckdb"
 
@@ -56,10 +52,5 @@ multi = false
 
 [[plugin.prepend_preloaders]]
 url   = "*.parquet"
-run   = "duckdb"
-multi = false
-
-[[plugin.prepend_preloaders]]
-url   = "*.txt"
 run   = "duckdb"
 multi = false

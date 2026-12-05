@@ -35,6 +35,7 @@ readonly MODULES=(
   'build-essential'
   'delta'
   'dua'
+  'duckdb'
   'duf'
   'eza'
   'fastfetch'
@@ -47,6 +48,7 @@ readonly MODULES=(
   'lazygit'
   'nodejs-lts'
   'nvim'
+  'ouch'
   'pi'
   'ripgrep'
   'starship'
@@ -170,6 +172,10 @@ module_dua() {
   apt-get install -y dua >/dev/null
 }
 
+module_duckdb() {
+  apt-get install -y duckdb >/dev/null
+}
+
 module_duf() {
   apt-get install -y duf >/dev/null
 }
@@ -218,6 +224,10 @@ module_nodejs-lts() {
 module_nvim() {
   apt-get install -y neovim >/dev/null
   chezmoi apply "$HOME/.config/nvim"
+}
+
+module_ouch() {
+  apt-get install -y ouch >/dev/null
 }
 
 module_pi() {
