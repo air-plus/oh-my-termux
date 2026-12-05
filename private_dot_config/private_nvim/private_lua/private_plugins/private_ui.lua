@@ -1,6 +1,6 @@
 return {
   -- 自定义启动页
-  'folke/snacks.nvim',
+  "folke/snacks.nvim",
   opts = {
     dashboard = {
       preset = {
