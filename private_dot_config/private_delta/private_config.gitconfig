@@ -8,3 +8,7 @@
 	features = catppuccin-mocha
 	navigate = true
 	dark = true
+[pager]
+	diff = delta tui
+	show = delta tui
+	log = delta tui
