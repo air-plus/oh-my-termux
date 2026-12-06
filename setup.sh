@@ -147,11 +147,6 @@ module_termux() {
   chezmoi apply "$HOME/.termux" "$HOME/.hushlogin"
 }
 
-module_git() {
-  apt-get install -y git >/dev/null
-  chezmoi apply "$HOME/.gitconfig"
-}
-
 module_bat() {
   apt-get install -y bat >/dev/null
   chezmoi apply "$HOME/.config/bat"
@@ -163,6 +158,7 @@ module_build-essential() {
 }
 
 module_delta() {
+  module_bat
   module_git
   apt-get install -y git-delta >/dev/null
   chezmoi apply "$HOME/.config/delta"
@@ -199,6 +195,11 @@ module_fzf() {
 
 module_gh() {
   apt-get install -y gh >/dev/null
+}
+
+module_git() {
+  apt-get install -y git >/dev/null
+  chezmoi apply "$HOME/.gitconfig"
 }
 
 module_htop() {
