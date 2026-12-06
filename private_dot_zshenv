@@ -7,12 +7,12 @@ export XDG_STATE_HOME="$HOME/.local/state"
 # PATH
 export PATH="$HOME/.local/bin:$PATH"
 
-# 地区
-export LANG='zh_CN.UTF-8'
+# 语言
+export LANG=zh_CN.UTF-8
 
 # 编辑器
 if (( $+commands[nvim] )); then
-  export EDITOR='nvim'
+  export EDITOR=nvim
   export VISUAL="$EDITOR"
 fi
 
