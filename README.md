@@ -39,7 +39,7 @@ Oh My Termux 是一个 Termux 配置集合仓库，集成 Zsh、Neovim、Git、Z
 在你的 Termux 执行下面这些命令 👇
 ```bash
 pkg update -y && pkg upgrade -y
-pkg install -y git
+pkg install -y git chezmoi
 chezmoi init air-plus/oh-my-termux
 chezmoi cd
 chmod +x setup.sh
@@ -52,7 +52,7 @@ chmod +x setup.sh
 在你的 Termux 执行下面这些命令 👇
 ```bash
 pkg update -y && pkg upgrade -y
-pkg install -y git
+pkg install -y git chezmoi
 chezmoi init air-plus/oh-my-termux
 chezmoi cd
 chmod +x setup.sh
