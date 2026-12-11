@@ -204,7 +204,6 @@ module_git() {
 
 module_htop() {
   apt-get install -y htop >/dev/null
-  chezmoi apply "$HOME/.config/htop"
 }
 
 module_jq() {
