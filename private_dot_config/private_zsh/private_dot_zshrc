@@ -76,5 +76,5 @@ done
 
 # fastfetch
 if (( $+commands[fastfetch] )); then
-  fastfetch -c examples/13.jsonc
+  fastfetch -c examples/14.jsonc
 fi
