@@ -23,7 +23,7 @@ fi
 
 # fzf
 if (( $+commands[fzf] )); then
-  export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
+  export FZF_DEFAULT_OPTS=" \
     --border \
     --cycle \
     --color=bg+:#313244,spinner:#F5E0DC,hl:#F38BA8 \
