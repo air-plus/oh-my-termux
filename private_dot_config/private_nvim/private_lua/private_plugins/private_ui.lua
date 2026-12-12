@@ -19,10 +19,10 @@ return {
         -- stylua: ignore
         ---@type snacks.dashboard.Item[]
         keys = {
-          { icon = '󰒲 ', key = 'l', desc = 'Lazy', action = ':Lazy' },
-          { icon = ' ', key = 'e', desc = 'Lazy Extras', action = ':LazyExtras' },
-          { icon = '󱌢 ', key = 'm', desc = 'Mason', action = ':Mason' },
-          { icon = ' ', key = 'q', desc = 'Quit', action = ':q' },
+          { icon = "󰒲 ", key = "l", desc = "Lazy", action = ":Lazy" },
+          { icon = " ", key = "e", desc = "Lazy Extras", action = ":LazyExtras" },
+          { icon = "󱌢 ", key = "m", desc = "Mason", action = ":Mason" },
+          { icon = " ", key = "q", desc = "Quit", action = ":q" },
         },
       },
     },
