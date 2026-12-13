@@ -296,5 +296,8 @@ for _m in "${SELECTED_MODULES[@]}"; do
   run_module "$_m"
 done
 
+warn '部分模块依赖 zsh 模块'
+warn '若发现部分模块异常，请尝试 ./setup.sh -m zsh'
+
 info 'Oh My Termux 安装完成'
 info '请重启 Termux'
