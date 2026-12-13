@@ -16,11 +16,6 @@ if (( $+commands[nvim] )); then
   export VISUAL="$EDITOR"
 fi
 
-# Starship
-if (( $+commands[starship] )); then
-  export STARSHIP_CONFIG="$XDG_CONFIG_HOME/starship/config.toml"
-fi
-
 # fzf
 if (( $+commands[fzf] )); then
   export FZF_DEFAULT_OPTS=" \

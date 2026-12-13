@@ -252,7 +252,6 @@ module_ripgrep() {
 
 module_starship() {
   apt-get install -y starship >/dev/null
-  chezmoi apply "$HOME/.config/starship"
 }
 
 module_wget() {
