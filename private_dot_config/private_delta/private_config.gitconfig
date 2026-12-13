@@ -6,6 +6,7 @@
 	diffFilter = delta --color-only
 [delta]
 	features = rose-pine
+	syntax-theme = Rose-Pine
 	navigate = true
 	dark = true
 	hyperlinks = true
