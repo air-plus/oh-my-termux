@@ -58,7 +58,7 @@ chezmoi cd
 chmod +x setup.sh
 ./setup.sh -m MODULES
 ```
-将 `MODULES` 替换为有效模块名称即可
+将 `MODULES` 替换为有效模块名称即可（可用 `./setup.sh --list-modules` 查看全部模块）
 
 ---
 
