@@ -14,29 +14,9 @@ run  = "plugin ouch"
 desc = "Compress with ouch"
 
 [[mgr.prepend_keymap]]
-on   = ["g", "o"]
-run  = "plugin duckdb -open"
-desc = "open with duckdb"
-
-[[mgr.prepend_keymap]]
-on   = ["g", "u"]
-run  = "plugin duckdb -ui"
-desc = "open with duckdb ui"
-
-[[mgr.prepend_keymap]]
-on   = "H"
-run  = "plugin duckdb -1"
-desc = "Scroll one column to the left"
-
-[[mgr.prepend_keymap]]
 on   = "l"
 run  = "plugin smart-enter"
 desc = "Enter the child directory, or open the file"
-
-[[mgr.prepend_keymap]]
-on   = "L"
-run  = "plugin duckdb +1"
-desc = "Scroll one column to the right"
 
 [[mgr.prepend_keymap]]
 on   = "p"

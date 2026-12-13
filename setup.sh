@@ -35,7 +35,6 @@ readonly MODULES=(
   'build-essential'
   'delta'
   'dua'
-  'duckdb'
   'duf'
   'eza'
   'fastfetch'
@@ -168,10 +167,6 @@ module_dua() {
   apt-get install -y dua >/dev/null
 }
 
-module_duckdb() {
-  apt-get install -y duckdb >/dev/null
-}
-
 module_duf() {
   apt-get install -y duf >/dev/null
 }
@@ -259,7 +254,6 @@ module_wget() {
 }
 
 module_yazi() {
-  module_duckdb
   module_ouch
   apt-get install -y yazi file >/dev/null
   chezmoi apply "$HOME/.config/yazi"
