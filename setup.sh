@@ -299,5 +299,7 @@ done
 warn '部分模块依赖 zsh 模块'
 warn '若发现部分模块异常，请尝试 ./setup.sh -m zsh'
 
+warn '另外，若发现颜色异常或出现豆腐块，请 ./setup.sh -m termux'
+
 info 'Oh My Termux 安装完成'
 info '请重启 Termux'
