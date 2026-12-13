@@ -1,11 +1,11 @@
 [include]
-	path = ~/.config/delta/themes/catppuccin.gitconfig
+	path = ~/.config/delta/themes/rose-pine.gitconfig
 [core]
 	pager = delta
 [interactive]
 	diffFilter = delta --color-only
 [delta]
-	features = catppuccin-mocha
+	features = rose-pine
 	navigate = true
 	dark = true
 	hyperlinks = true

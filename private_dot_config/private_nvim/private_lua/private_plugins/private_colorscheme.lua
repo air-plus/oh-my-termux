@@ -1,11 +1,11 @@
 return {
-  -- 配置 Catppuccin
+  -- 安装并配置 Rose Pine 主题
   {
-    "catppuccin/nvim",
+    "rose-pine/neovim",
+    name = "rose-pine",
     opts = {
-      transparent_background = true,
-      float = {
-        transparent = true,
+      style = {
+        transparency = true,
       },
     },
   },
@@ -14,8 +14,8 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      -- 使用 Catppuccin Mocha 主题
-      colorscheme = "catppuccin",
+      -- 使用 Rose Pine 主题
+      colorscheme = "rose-pine",
     },
   },
 }

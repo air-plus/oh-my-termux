@@ -24,6 +24,6 @@ rev = "3f8c863"
 hash = "87b9233a74325e95011670ed20bbd0d4"
 
 [[flavor.deps]]
-use = "yazi-rs/flavors:catppuccin-mocha"
-rev = "38c08d8"
-hash = "57d33c9c6107017bf8afc8df186356c5"
+use = "Mintass/rose-pine"
+rev = "d91f8f2"
+hash = "87da3630653b6d272e43658418599188"
