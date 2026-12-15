@@ -46,6 +46,7 @@ zinit wait lucid light-mode for \
   atload'!_zsh_autosuggest_start' \
   zsh-users/zsh-autosuggestions \
   zdharma-continuum/fast-syntax-highlighting
+
 # 补全
 zstyle ':completion:*' menu select
 zstyle ':completion:*' matcher-list \
