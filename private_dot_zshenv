@@ -30,7 +30,7 @@ if (( $+commands[fzf] )); then
 --layout=reverse"
 
   if (( $+commands[bat] )); then
-    FZF_DEFAULT_OPTS+=" --preview 'bat -nr :200 --color=always {}'"
+    FZF_DEFAULT_OPTS+=' --preview "bat -nr :20 --color=always {}"'
   fi
 
   if (( $+commands[fd] )); then
