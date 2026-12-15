@@ -21,6 +21,9 @@ zinit light-mode for \
 
 ### End of Zinit's installer chunk
 
+# fpath
+zinit add-fpath "$PREFIX/share/zsh/site-functions"
+
 # 历史记录
 if [[ ! -d "$XDG_STATE_HOME/zsh" ]]; then
   mkdir -p "$XDG_STATE_HOME/zsh"
@@ -39,8 +42,7 @@ setopt share_history
 
 # 插件
 zinit wait lucid light-mode for \
-  atload'zicompinit; zicdreplay' \
-  zsh-users/zsh-completions \
+  atinit'zicompinit; zicdreplay' \
   zsh-users/zsh-autosuggestions \
   zdharma-continuum/fast-syntax-highlighting
 
