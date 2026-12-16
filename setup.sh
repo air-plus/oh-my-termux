@@ -91,8 +91,7 @@ modules_exists() {
 add_module() {
   local m=$1
   [[ -z "$m" ]] && return
-  modules_exists "$m" ||
-    error "模块 '$1' 不存在"
+  modules_exists "$m" || error "模块 '$1' 不存在"
   [[ -n "${SEEN_MODULES[$m]:-}" ]] && return
   SEEN_MODULES[$m]=1
   SELECTED_MODULES+=("$m")
