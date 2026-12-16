@@ -29,7 +29,7 @@ if (( $+commands[fzf] )); then
 --layout reverse"
 
   if (( $+commands[bat] )); then
-    export FZF_CTRL_T_OPTS='--preview "bat -nr :20 --color always {}"'
+    export FZF_CTRL_T_OPTS='--preview "bat -n --color always {}"'
   fi
 
   if (( $+commands[eza] )); then
