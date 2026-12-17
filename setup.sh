@@ -275,7 +275,7 @@ run_module() {
   local module=$1
   local fn="module_$module"
 
-  [[ ! declare -F "$fn" >/dev/null ]] \
+  ! declare -F "$fn" >/dev/null \
   && error "模块 '$module' 不存在处理函数"
 
   info "正在处理：$module"
