@@ -25,9 +25,7 @@ zinit light-mode for \
 zinit add-fpath "$PREFIX/share/zsh/site-functions"
 
 # 历史记录
-if [[ ! -d "$XDG_STATE_HOME/zsh" ]]; then
-  mkdir -p "$XDG_STATE_HOME/zsh"
-fi
+[[ ! -d "$XDG_STATE_HOME/zsh" ]] && mkdir -p "$XDG_STATE_HOME/zsh"
 
 HISTFILE="$XDG_STATE_HOME/zsh/history.txt"
 HISTSIZE=10000
@@ -55,17 +53,9 @@ zstyle ':completion:*' matcher-list \
   'l:|=* r:|=*'
 
 # 工具集成
-if (( $+commands[fzf] )); then
-  source <(fzf --zsh)
-fi
-
-if (( $+commands[zoxide] )); then
-  eval "$(zoxide init zsh)"
-fi
-
-if (( $+commands[starship] )); then
-  eval "$(starship init zsh)"
-fi
+(( $+commands[fzf] )) && source <(fzf --zsh)
+(( $+commands[zoxide] )) && eval "$(zoxide init zsh)"
+(( $+commands[starship] )) && eval "$(starship init zsh)"
 
 # 引用外部文件
 for file in $ZDOTDIR/*.zsh; do
@@ -73,6 +63,4 @@ for file in $ZDOTDIR/*.zsh; do
 done
 
 # fastfetch
-if (( $+commands[fastfetch] )); then
-  fastfetch -c examples/14.jsonc
-fi
+(( $+commands[fastfetch] )) && fastfetch -c examples/14.jsonc
