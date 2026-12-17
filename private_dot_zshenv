@@ -32,7 +32,7 @@ if (( $+commands[fzf] )); then
   export FZF_CTRL_T_OPTS='--preview "bat -n --color always {}"'
 
   (( $+commands[eza] )) &&
-    export FZF_ALT_C_OPTS="--preview 'eza -TL 2 -I \"node_modules|.git\" \
+  export FZF_ALT_C_OPTS="--preview 'eza -TL 2 -I \"node_modules|.git\" \
 --git-ignore --group-directories-first --icons auto --color always {}'"
 
   (( $+commands[fd] )) &&
