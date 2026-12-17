@@ -28,18 +28,15 @@ if (( $+commands[fzf] )); then
 --info inline \
 --layout reverse"
 
-  if (( $+commands[bat] )); then
-    export FZF_CTRL_T_OPTS='--preview "bat -n --color always {}"'
-  fi
+  (( $+commands[bat] )) &&
+  export FZF_CTRL_T_OPTS='--preview "bat -n --color always {}"'
 
-  if (( $+commands[eza] )); then
+  (( $+commands[eza] )) &&
     export FZF_ALT_C_OPTS="--preview 'eza -TL 2 -I \"node_modules|.git\" \
 --git-ignore --group-directories-first --icons auto --color always {}'"
-  fi
 
-  if (( $+commands[fd] )); then
-    export FZF_DEFAULT_COMMAND='fd -Ht f -E .git -E node_modules'
-  fi
+  (( $+commands[fd] )) &&
+  export FZF_DEFAULT_COMMAND='fd -Ht f -E .git -E node_modules'
 fi
 
 # Zsh

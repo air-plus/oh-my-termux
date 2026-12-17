@@ -95,8 +95,8 @@ add_module() {
   SELECTED_MODULES+=("$m")
 }
 
-OPTS=$(getopt -o am:yh --long all,module:,yes,help,list-modules -n "$0" -- "$@") \
-|| error '选项解析失败'
+OPTS=$(getopt -o am:yh --long all,module:,yes,help,list-modules -n "$0" -- "$@") ||
+error '选项解析失败'
 eval set -- "$OPTS"
 
 while true; do
@@ -135,8 +135,8 @@ if [[ $# -gt 0 ]]; then
   error "不被接受的位置参数：$*"
 fi
 
-[[ "$ALL_FLAG" == true || ${#SELECTED_MODULES[@]} -eq 0 ]] \
-&& SELECTED_MODULES=("${MODULES[@]}")
+[[ "$ALL_FLAG" == true || ${#SELECTED_MODULES[@]} -eq 0 ]] &&
+SELECTED_MODULES=("${MODULES[@]}")
 
 module_termux() {
   chezmoi apply "$HOME/.termux" "$HOME/.hushlogin"
@@ -275,8 +275,8 @@ run_module() {
   local module=$1
   local fn="module_$module"
 
-  ! declare -F "$fn" >/dev/null \
-  && error "模块 '$module' 不存在处理函数"
+  ! declare -F "$fn" >/dev/null &&
+  error "模块 '$module' 不存在处理函数"
 
   info "正在处理：$module"
   "$fn" || error "模块 '$module' 处理失败"
