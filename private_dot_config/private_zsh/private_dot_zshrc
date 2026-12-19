@@ -41,7 +41,7 @@ setopt share_history
 # 插件
 zinit wait lucid light-mode for \
   atinit'ZINIT[COMPINIT_OPTS]=-C; zicompinit; zicdreplay -q' \
-  atload'!_zsh_autosuggest_start' \
+  atload'_zsh_autosuggest_start' \
   zsh-users/zsh-autosuggestions \
   zdharma-continuum/fast-syntax-highlighting
 
