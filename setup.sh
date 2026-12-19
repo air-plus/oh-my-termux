@@ -45,8 +45,8 @@ readonly MODULES=(
   'lazygit'
   'nodejs-lts'
   'nvim'
+  'opencode'
   'ouch'
-  'pi'
   'ripgrep'
   'starship'
   'termux'
@@ -96,7 +96,7 @@ add_module() {
 }
 
 OPTS=$(getopt -o am:yh --long all,module:,yes,help,list-modules -n "$0" -- "$@") ||
-error '选项解析失败'
+  error '选项解析失败'
 eval set -- "$OPTS"
 
 while true; do
@@ -136,7 +136,7 @@ if [[ $# -gt 0 ]]; then
 fi
 
 [[ "$ALL_FLAG" == true || ${#SELECTED_MODULES[@]} -eq 0 ]] &&
-SELECTED_MODULES=("${MODULES[@]}")
+  SELECTED_MODULES=("${MODULES[@]}")
 
 module_termux() {
   chezmoi apply "$HOME/.termux" "$HOME/.hushlogin"
@@ -217,24 +217,13 @@ module_nvim() {
   chezmoi apply "$HOME/.config/nvim"
 }
 
-module_ouch() {
-  apt-get install -y ouch >/dev/null
+module_opencode() {
+  apt-get install -y opencode >/dev/null
+  chezmoi apply "$HOME/.config/opencode"
 }
 
-module_pi() {
-  info 'Pi 是一个 Agent 框架'
-  info '考虑到可能有人不需要这个功能，因此作为可选项'
-
-  local choice=n
-  if [[ "$YES_FLAG" == false ]]; then
-    read -rp '是否安装 Pi？（y/N）：' choice
-    choice=${choice:-n}
-  fi
-
-  case "${choice,,}" in
-  y | yes) curl -fsSL https://pi.dev/install.sh | sh ;;
-  *) : ;;
-  esac
+module_ouch() {
+  apt-get install -y ouch >/dev/null
 }
 
 module_ripgrep() {
@@ -276,7 +265,7 @@ run_module() {
   local fn="module_$module"
 
   ! declare -F "$fn" >/dev/null &&
-  error "模块 '$module' 不存在处理函数"
+    error "模块 '$module' 不存在处理函数"
 
   info "正在处理：$module"
   "$fn" || error "模块 '$module' 处理失败"
