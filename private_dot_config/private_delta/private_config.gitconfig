@@ -10,7 +10,3 @@
 	navigate = true
 	dark = true
 	hyperlinks = true
-[pager]
-	diff = delta tui
-	show = delta tui
-	log = delta tui
