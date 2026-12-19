@@ -182,6 +182,7 @@ module_fd() {
 
 module_fzf() {
   apt-get install -y fzf >/dev/null
+  chezmoi apply "$HOME/.config/fzf"
 }
 
 module_gh() {
