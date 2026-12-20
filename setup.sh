@@ -58,7 +58,6 @@ readonly MODULES=(
 )
 
 ALL_FLAG=false
-YES_FLAG=false
 SELECTED_MODULES=()
 declare -A SEEN_MODULES=()
 
@@ -71,7 +70,6 @@ Oh My Termux 安装引导
 选项:
   -a，--all                 安装全部模块，默认行为
   -m，--module <MODULES>    安装 <MODULES>
-  -y, --yes                 非交互模式，所有提示采用默认值
   -h，--help                显示此引导信息
   --list-modules            列出全部模块
 EOF
@@ -95,7 +93,7 @@ add_module() {
   SELECTED_MODULES+=("$m")
 }
 
-OPTS=$(getopt -o am:yh --long all,module:,yes,help,list-modules -n "$0" -- "$@") ||
+OPTS=$(getopt -o am:h --long all,module:,help,list-modules -n "$0" -- "$@") ||
   error '选项解析失败'
 eval set -- "$OPTS"
 
@@ -118,10 +116,6 @@ while true; do
     printf '%s\n' "${MODULES[@]}"
     exit 0
     ;;
-  -y | --yes)
-    YES_FLAG=true
-    shift
-    ;;
   -h | --help) show_help ;;
   --)
     shift
@@ -136,7 +130,7 @@ if [[ $# -gt 0 ]]; then
 fi
 
 [[ "$ALL_FLAG" == true || ${#SELECTED_MODULES[@]} -eq 0 ]] &&
-  SELECTED_MODULES=("${MODULES[@]}")
+SELECTED_MODULES=("${MODULES[@]}")
 
 module_termux() {
   chezmoi apply "$HOME/.termux" "$HOME/.hushlogin"
@@ -265,8 +259,7 @@ run_module() {
   local module=$1
   local fn="module_$module"
 
-  ! declare -F "$fn" >/dev/null &&
-    error "模块 '$module' 不存在处理函数"
+  ! declare -F "$fn" >/dev/null && error "模块 '$module' 不存在处理函数"
 
   info "正在处理：$module"
   "$fn" || error "模块 '$module' 处理失败"
