@@ -31,5 +31,8 @@ if (( $+commands[fzf] )); then
   export FZF_DEFAULT_COMMAND='fd -Ht f -E .git -E node_modules'
 fi
 
+# Mandoc
+(( $+commands[man] )) && (( $+commands[bat] )) && export MANPAGER='bat -pl man'
+
 # Zsh
 export ZDOTDIR="$XDG_CONFIG_HOME/zsh"
