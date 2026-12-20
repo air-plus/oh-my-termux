@@ -32,7 +32,7 @@ if (( $+commands[fzf] )); then
 fi
 
 # Mandoc
-(( $+commands[man] )) && (( $+commands[bat] )) && export MANPAGER='bat -pl man'
+(( $+commands[man] && $+commands[bat] )) && export MANPAGER='bat -pl man'
 
 # Zsh
 export ZDOTDIR="$XDG_CONFIG_HOME/zsh"
