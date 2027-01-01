@@ -10,3 +10,4 @@
 	navigate = true
 	dark = true
 	hyperlinks = true
+  line-numbers = true
